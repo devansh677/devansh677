@@ -1,47 +1,28 @@
 ## Building in public
 
-<div align="center">
+Hi, I'm Devansh — an IIM Bangalore / IVB student and founder-minded builder working across AI, product, growth and practical software.
 
-# devansh
+I like turning messy problems into small, usable products, then explaining how they work.
 
-> Technical founder
+## Selected work
 
-<p align="center">
-  <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=devansh677"><img src="https://www.gitskins.com/api/section/hero?username=devansh677&theme=satan&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F268321764%3Fv%3D4" alt="devansh677 hero visual" /></a>
-</p>
+| Project | What it demonstrates |
+|---|---|
+| [Reel Resource Bot](https://github.com/devansh677/reelbot) | An Instagram DM workflow that finds the public resource behind “comment to get it” reels, replies with a link, and deduplicates results in Google Sheets. |
+| [CampusFlow](https://github.com/devansh677/campus-flow) | A room-booking product with authentication, availability filters, conflict-safe bookings and an admin dashboard. |
+| [Circle](https://github.com/devansh677/circle) | A student-life prototype for Chennai covering food, laundry, spoken Tamil, routes and budget discovery. |
+| [NIFTY Volatility Explorer](https://github.com/devansh677/Options-project) | A research-oriented options workflow for collecting NIFTY snapshots, deriving implied volatility/Greeks and separating collection from read-only analysis. |
+| [Vendor Scorecard](https://github.com/devansh677/vendor-scorecard) | An explainable returns-to-vendor quality workflow with explicit data lineage, scoring tiers and drill-down outputs. |
+| [AI Skills Library](https://github.com/devansh677/ai-skills-library) | A lightweight index for finding relevant agent skills and repositories without copying large toolchains locally. |
 
-</div>
+## What I build with
 
-## The point of view
+**Tech:** HTML, CSS, JavaScript, Python, SQL fundamentals, C, Git, GitHub, Vercel, Supabase, Ollama and AI coding agents.
 
-> Building useful things and learning in public.
+**Business:** product research, customer interviews, market/competitor research, Excel, Meta Ads Library, Google Trends, Canva, CapCut, Figma, Notion and n8n.
 
-- 📍 Based in **Chennai**
-- 👥 **0** followers · **2** following
+## Approach
 
-*Small, useful work over vague claims.*
+Evidence first. Small scope. Clear handoffs. Human review where a decision could be costly.
 
-## Products and proof
-
-<table>
-<tr><td width="32%"><b><a href="https://github.com/devansh677/reelbot">reelbot</a></b></td><td>Instagram DM bot that finds the resource behind &quot;comment to get it&quot; reels: replies with the link in seconds and logs every unique resource to a Google Sheet. Node.js · Vercel · Instagram Graph API · Gemini + Google Search · Apps Script<br/><sub>JavaScript · 0 stars</sub></td></tr>
-<tr><td width="32%"><b><a href="https://github.com/devansh677/mahavir-paints-ratia">mahavir-paints-ratia</a></b></td><td>IIM Bangalore Website Development final: small-business catalogue for Shree Mahavir Paints &amp; Plywood.<br/><sub>HTML · 0 stars</sub></td></tr>
-<tr><td width="32%"><b><a href="https://github.com/devansh677/portfolio-page">portfolio-page</a></b></td><td>A selected project from this GitHub profile.<br/><sub>CSS · 0 stars</sub></td></tr>
-<tr><td width="32%"><b><a href="https://github.com/devansh677/ai-skills-library">ai-skills-library</a></b></td><td>A lightweight AI context guide and index of skill and repository references.<br/><sub>open source · 0 stars</sub></td></tr>
-</table>
-
-## Momentum
-
-<table>
-<tr><td align="center"><b>8</b><br/><sub>repos</sub></td><td align="center"><b>0</b><br/><sub>stars</sub></td><td align="center"><b>117</b><br/><sub>contributions</sub></td></tr>
-</table>
-
-## Start a conversation
-
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/social?username=devansh677&theme=satan&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F268321764%3Fv%3D4" alt="devansh677 social visual" />
-</p>
-
-<a href="https://github.com/devansh677">GitHub</a>
-
-<p align="center"><sub>devansh · Founder profile generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=devansh677">GitSkins</a></sub></p>
+For internship or collaboration conversations, start with a project README above. Each one explains the problem, the workflow, the stack and the current boundaries.
